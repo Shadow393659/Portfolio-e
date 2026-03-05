@@ -81,13 +81,7 @@ export function HeroSection() {
             transition={{ duration: 0.8, delay: 0.8 }}
             className="mt-10 flex flex-col gap-4 sm:flex-row"
           >
-            <a
-              href="#projects"
-              className="group inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-6 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:shadow-xl hover:shadow-primary/30 hover:brightness-110"
-            >
-              View Projects
-              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-            </a>
+           
             <a
               href="#contact"
               className="glass-glow inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3.5 text-sm font-semibold text-foreground transition-all hover:border-primary/50"
