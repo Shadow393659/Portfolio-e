@@ -7,21 +7,21 @@ import { Trophy, Code2, Server, Zap } from "lucide-react"
 const achievements = [
   {
     icon: Trophy,
-    year: "2024",
+    year: "2026",
     title: "500+ LeetCode Problems Solved",
     description:
       "Mastered data structures and algorithms by consistently solving complex problems across arrays, trees, graphs, dynamic programming, and more.",
   },
   {
     icon: Code2,
-    year: "2023 - Present",
+    year: "2025 - Present",
     title: "Full Stack Projects Delivered",
     description:
       "Built and deployed multiple production-grade applications using the MERN stack, handling everything from database architecture to responsive UI design.",
   },
   {
     icon: Server,
-    year: "2023",
+    year: "2026",
     title: "Industry-Ready Backend Systems",
     description:
       "Designed and implemented scalable RESTful APIs with authentication, authorization, rate limiting, and efficient database query patterns.",
