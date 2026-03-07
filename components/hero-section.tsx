@@ -100,7 +100,7 @@ export function HeroSection() {
           >
             {[
               { value: "500+", label: "DSA Problems" },
-              { value: "10+", label: "Projects Built" },
+              
              
             ].map((stat) => (
               <div key={stat.label}>
